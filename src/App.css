@@ -1,38 +1,162 @@
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+
+  /* Modern gradient background */
+  background: linear-gradient(135deg, #e0f7fa, #f1f8e9);
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+/* Header */
+header h1 {
+  color: #2c3e50;
+  margin: 30px 0;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* Auth box (login/register) */
+.auth-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin: 50px auto;
+}
+
+.auth-box input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.auth-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.auth-actions button {
+  flex: 1;
+  margin: 5px;
+  padding: 12px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.auth-actions button:hover {
+  background: #2980b9;
+}
+
+/* Logout button */
+.logout-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+.logout-btn:hover {
+  background: #c0392b;
+}
+
+/* Task form */
+.task-form {
+  display: flex;
+  gap: 15px;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  margin-bottom: 30px;
+}
+
+.task-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 250px;
+}
+
+.task-form button {
+  padding: 12px 20px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.task-form button:hover {
+  background: #27ae60;
+}
+
+/* Task list */
+.task-list {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.task-list li {
+  background: white;
+  margin: 12px 0;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-info strong {
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.task-info small {
+  display: block;
+  color: #7f8c8d;
+  font-size: 12px;
+}
+
+.task-actions button {
+  margin-left: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-actions button:first-child {
+  background: #3498db;
   color: white;
 }
-
-.App-link {
-  color: #61dafb;
+.task-actions button:first-child:hover {
+  background: #2980b9;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+}
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+.completed strong {
+  text-decoration: line-through;
+  color: #95a5a6;
 }
